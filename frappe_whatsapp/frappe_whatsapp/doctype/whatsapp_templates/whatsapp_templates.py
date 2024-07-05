@@ -98,7 +98,7 @@ class WhatsAppTemplates(Document):
             "category": self.category,
             "components": [],
         }
-        if self.category == "authentication":
+        if self.category == "AUTHENTICATION":
             if self.message_send_ttl_seconds:
                 data["message_send_ttl_seconds"] = self.message_send_ttl_seconds 
 
@@ -168,7 +168,7 @@ class WhatsAppTemplates(Document):
         self.get_settings()
         data = {"components": []}
 
-        if self.category == "authentication":
+        if self.category == "AUTHENTICATION":
 
             # data["category"] = "AUTHENTICATION" 
             # if self.message_send_ttl_seconds:
