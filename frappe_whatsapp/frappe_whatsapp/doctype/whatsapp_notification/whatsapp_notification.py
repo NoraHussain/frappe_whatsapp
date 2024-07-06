@@ -99,7 +99,7 @@ class WhatsAppNotification(Document):
                     "type": "body",
                     "parameters": parameters
                 }]
-                if template.category == "authentication":
+                if template.category == "AUTHENTICATION":
                     data['template']["components"].append(
                         {
                             "type": "button",
